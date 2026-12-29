@@ -1,0 +1,57 @@
+{
+ "tagline": "hospitales y clínicas cerca de ti",
+ "singular": "Centro médico",
+ "fields": {
+  "amenity": "Tipo",
+  "emergency": "Servicio de urgencias",
+  "operator": "Gestor",
+  "opening_hours": "Horario",
+  "phone": "Teléfono",
+  "website": "Web",
+  "wheelchair": "Acceso en silla de ruedas"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "closed": "🚪 Cerrado",
+  "gone": "❌ Ya no existe"
+ },
+ "landing": {
+  "headline": "¿Dónde está el hospital más cercano?",
+  "lead": "Hospitales y clínicas de Rumanía, según las etiquetas de OpenStreetMap. En una emergencia llama al 112.",
+  "cards": [
+   [
+    "🚑",
+    "Emergencia: 112",
+    "Si es grave, no busques en un mapa. Llama al 112 y sigue las instrucciones."
+   ],
+   [
+    "🏥",
+    "Filtros",
+    "Muestra solo hospitales o lugares marcados con servicio de urgencias."
+   ]
+  ],
+  "faq": [
+   [
+    "¿Puedo presentarme en cualquiera?",
+    "No te fíes solo del mapa. Llama antes para saber horarios, especialidades y condiciones de admisión."
+   ],
+   [
+    "¿La lista está completa?",
+    "No. Los datos de OpenStreetMap pueden faltar o estar desfasados, incluida la etiqueta de urgencias."
+   ]
+  ]
+ },
+ "notice": "En una emergencia llama al 112. Los datos pueden estar incompletos o desfasados.",
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitado",
+  "hospital": "hospital",
+  "clinic": "clínica"
+ },
+ "filters": {
+  "er": "🚑 Urgencias",
+  "hosp": "🏥 Hospital",
+  "wc": "♿ Accesible"
+ }
+}

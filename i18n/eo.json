@@ -1,0 +1,57 @@
+{
+ "tagline": "hospitaloj kaj klinikoj proksime",
+ "singular": "Medicinejo",
+ "fields": {
+  "amenity": "Speco",
+  "emergency": "Urĝakceptejo",
+  "operator": "Funkciiganto",
+  "opening_hours": "Horaro",
+  "phone": "Telefono",
+  "website": "Retejo",
+  "wheelchair": "Rulseĝa aliro"
+ },
+ "reports": {
+  "ok": "✅ Funkcias",
+  "closed": "🚪 Fermita",
+  "gone": "❌ Ne plu ekzistas"
+ },
+ "landing": {
+  "headline": "Kie estas la plej proksima hospitalo?",
+  "lead": "Hospitaloj kaj klinikoj en Rumanio, kiel markite en OpenStreetMap. En krizo voku 112.",
+  "cards": [
+   [
+    "🚑",
+    "Krizo: 112",
+    "Se la afero estas serioza, ne serĉu sur mapo. Voku 112 kaj sekvu la instrukciojn."
+   ],
+   [
+    "🏥",
+    "Filtriloj",
+    "Montru nur hospitalojn aŭ lokojn markitajn kun urĝakceptejo."
+   ]
+  ],
+  "faq": [
+   [
+    "Ĉu mi povas simple eniri en iun ajn el ili?",
+    "Ne fidu nur la mapon. Antaŭe telefonu pri horaro, fakoj kaj akceptado."
+   ],
+   [
+    "Ĉu la listo estas kompleta?",
+    "Ne. La datumoj de OpenStreetMap povas manki aŭ esti malaktualaj, inkluzive de la marko pri urĝakceptejo."
+   ]
+  ]
+ },
+ "notice": "En krizo voku 112. La datumoj povas esti nekompletaj aŭ malaktualaj.",
+ "values": {
+  "yes": "jes",
+  "no": "ne",
+  "limited": "parte",
+  "hospital": "hospitalo",
+  "clinic": "kliniko"
+ },
+ "filters": {
+  "er": "🚑 Urĝakceptejo",
+  "hosp": "🏥 Hospitalo",
+  "wc": "♿ Alirebla"
+ }
+}

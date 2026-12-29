@@ -1,0 +1,57 @@
+{
+ "tagline": "spitale dhe klinika pranë teje",
+ "singular": "Qendër shëndetësore",
+ "fields": {
+  "amenity": "Lloji",
+  "emergency": "Pavijon urgjence",
+  "operator": "Operatori",
+  "opening_hours": "Orari",
+  "phone": "Telefoni",
+  "website": "Faqja web",
+  "wheelchair": "Qasje me karrocë"
+ },
+ "reports": {
+  "ok": "✅ Punon",
+  "closed": "🚪 Mbyllur",
+  "gone": "❌ S'është më aty"
+ },
+ "landing": {
+  "headline": "Ku është spitali më i afërt?",
+  "lead": "Spitale dhe klinika në Rumani, siç janë shënuar në OpenStreetMap. Në rast urgjence telefono 112.",
+  "cards": [
+   [
+    "🚑",
+    "Urgjencë: 112",
+    "Nëse është serioze, mos kërko në hartë. Telefono 112 dhe ndiq udhëzimet."
+   ],
+   [
+    "🏥",
+    "Filtra",
+    "Shfaq vetëm spitalet ose vendet e shënuara me pavijon urgjence."
+   ]
+  ],
+  "faq": [
+   [
+    "A mund të hyj në cilindo prej tyre?",
+    "Mos u mbështet vetëm te harta. Telefono më parë për orarin, pavijonet dhe pranimin."
+   ],
+   [
+    "A është lista e plotë?",
+    "Jo. Të dhënat e OpenStreetMap mund të mungojnë ose të jenë të vjetruara, edhe etiketa e urgjencës."
+   ]
+  ]
+ },
+ "notice": "Në rast urgjence telefono 112. Të dhënat mund të jenë të paplota ose të vjetruara.",
+ "values": {
+  "yes": "po",
+  "no": "jo",
+  "limited": "e kufizuar",
+  "hospital": "spital",
+  "clinic": "klinikë"
+ },
+ "filters": {
+  "er": "🚑 Urgjencë",
+  "hosp": "🏥 Spital",
+  "wc": "♿ Me qasje"
+ }
+}

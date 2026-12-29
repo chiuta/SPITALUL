@@ -1,0 +1,57 @@
+{
+ "tagline": "ospedali e cliniche vicino a te",
+ "singular": "Struttura sanitaria",
+ "fields": {
+  "amenity": "Tipo",
+  "emergency": "Pronto soccorso",
+  "operator": "Gestore",
+  "opening_hours": "Orari",
+  "phone": "Telefono",
+  "website": "Sito web",
+  "wheelchair": "Accesso in carrozzina"
+ },
+ "reports": {
+  "ok": "✅ Funziona",
+  "closed": "🚪 Chiuso",
+  "gone": "❌ Non c’è più"
+ },
+ "landing": {
+  "headline": "Dov’è l’ospedale più vicino?",
+  "lead": "Ospedali e cliniche in Romania, come indicati in OpenStreetMap. In caso di emergenza chiama il 112.",
+  "cards": [
+   [
+    "🚑",
+    "Emergenza: 112",
+    "Se è grave, non cercare sulla mappa. Chiama il 112 e segui le istruzioni."
+   ],
+   [
+    "🏥",
+    "Filtri",
+    "Mostra solo gli ospedali o i luoghi indicati con pronto soccorso."
+   ]
+  ],
+  "faq": [
+   [
+    "Posso presentarmi in uno qualsiasi?",
+    "Non affidarti solo alla mappa. Telefona prima per orari, reparti e accettazione."
+   ],
+   [
+    "L’elenco è completo?",
+    "No. I dati di OpenStreetMap possono mancare o essere superati, compresa l’indicazione del pronto soccorso."
+   ]
+  ]
+ },
+ "notice": "In caso di emergenza chiama il 112. I dati possono essere incompleti o superati.",
+ "values": {
+  "yes": "sì",
+  "no": "no",
+  "limited": "parziale",
+  "hospital": "ospedale",
+  "clinic": "clinica"
+ },
+ "filters": {
+  "er": "🚑 Pronto soccorso",
+  "hosp": "🏥 Ospedale",
+  "wc": "♿ Accessibile"
+ }
+}

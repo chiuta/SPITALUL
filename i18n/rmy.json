@@ -1,0 +1,57 @@
+{
+ "tagline": "spitalur thaj klìnike paśal tute",
+ "singular": "Medikalno than",
+ "fields": {
+  "amenity": "Tipo",
+  "emergency": "Urʒèncaqo than andre",
+  "operator": "Operatori",
+  "opening_hours": "Programo",
+  "phone": "Telefono",
+  "website": "Web-rig",
+  "wheelchair": "Aresipen rotenqe skaminesa"
+ },
+ "reports": {
+  "ok": "✅ Kerel buti",
+  "closed": "🚪 Phandlo",
+  "gone": "❌ Maj naj"
+ },
+ "landing": {
+  "headline": "Kaj si o maj paśutno spitàli?",
+  "lead": "Spitalur thaj klìnike ande Rumùnia, sar si markome ande OpenStreetMap. Ande urʒènca akhar 112.",
+  "cards": [
+   [
+    "🚑",
+    "Urʒènca: 112",
+    "Te si pharo, na rode pe harta. Akhar 112 thaj ker so phenen tuqe."
+   ],
+   [
+    "🏥",
+    "Filtrur",
+    "Sikav numa spitalur vaj thana markome urʒèncaqe thaneça."
+   ]
+  ],
+  "faq": [
+   [
+    "Śaj dav andre ande svako than?",
+    "Na paćă numa i harta. Akhar anglal vaś o programo, e sèkcie thaj o priimipen."
+   ],
+   [
+    "I lìsta si pherdi?",
+    "Na. E OpenStreetMap datură śaj te falin vaj te aven purane, vi e urʒèncaqo śèno."
+   ]
+  ]
+ },
+ "notice": "Ande urʒènca akhar 112. E datură śaj te na aven pherde vaj te aven purane.",
+ "values": {
+  "yes": "va",
+  "no": "na",
+  "limited": "xari",
+  "hospital": "spitàli",
+  "clinic": "klìnika"
+ },
+ "filters": {
+  "er": "🚑 Urʒènca",
+  "hosp": "🏥 Spitàli",
+  "wc": "♿ Aresimasqo"
+ }
+}

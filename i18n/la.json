@@ -1,0 +1,57 @@
+{
+ "tagline": "valetudinaria et clinicae prope te",
+ "singular": "Institutum medicum",
+ "fields": {
+  "amenity": "Genus",
+  "emergency": "Sectio casuum urgentium",
+  "operator": "Curator",
+  "opening_hours": "Horae",
+  "phone": "Telephonum",
+  "website": "Situs interretialis",
+  "wheelchair": "Aditus sellae rotatili"
+ },
+ "reports": {
+  "ok": "✅ Operatur",
+  "closed": "🚪 Clausum",
+  "gone": "❌ Non iam exstat"
+ },
+ "landing": {
+  "headline": "Ubi est valetudinarium proximum?",
+  "lead": "Valetudinaria et clinicae in Romania, ut in OpenStreetMap notantur. In periculo voca 112.",
+  "cards": [
+   [
+    "🚑",
+    "In periculo: 112",
+    "Si res gravis est, noli in tabula quaerere. Voca 112 et praeceptis pare."
+   ],
+   [
+    "🏥",
+    "Cribra",
+    "Sola valetudinaria aut loci cum sectione casuum urgentium notata ostende."
+   ]
+  ],
+  "faq": [
+   [
+    "Possumne quodlibet intrare?",
+    "Noli soli tabulae confidere. Prius telephona de horis, sectionibus et admissione."
+   ],
+   [
+    "Estne index completus?",
+    "Minime. Data OpenStreetMap deesse aut obsoleta esse possunt, etiam nota casuum urgentium."
+   ]
+  ]
+ },
+ "notice": "In periculo voca 112. Data imperfecta aut obsoleta esse possunt.",
+ "values": {
+  "yes": "ita",
+  "no": "non",
+  "limited": "ex parte",
+  "hospital": "valetudinarium",
+  "clinic": "clinica"
+ },
+ "filters": {
+  "er": "🚑 Casus urgentes",
+  "hosp": "🏥 Valetudinarium",
+  "wc": "♿ Pervium"
+ }
+}

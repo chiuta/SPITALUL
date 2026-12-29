@@ -1,0 +1,57 @@
+{
+ "tagline": "yakınındaki hastaneler ve klinikler",
+ "singular": "Sağlık kuruluşu",
+ "fields": {
+  "amenity": "Tür",
+  "emergency": "Acil servis",
+  "operator": "İşletmeci",
+  "opening_hours": "Saatler",
+  "phone": "Telefon",
+  "website": "Web sitesi",
+  "wheelchair": "Tekerlekli sandalye erişimi"
+ },
+ "reports": {
+  "ok": "✅ Çalışıyor",
+  "closed": "🚪 Kapalı",
+  "gone": "❌ Artık yok"
+ },
+ "landing": {
+  "headline": "En yakın hastane nerede?",
+  "lead": "Romanya'daki hastaneler ve klinikler, OpenStreetMap'te etiketlendiği gibi. Acil durumda 112'yi ara.",
+  "cards": [
+   [
+    "🚑",
+    "Acil durum: 112",
+    "Durum ciddiyse haritada arama. 112'yi ara ve talimatlara uy."
+   ],
+   [
+    "🏥",
+    "Filtreler",
+    "Yalnızca hastaneleri ya da acil servis etiketi olan yerleri göster."
+   ]
+  ],
+  "faq": [
+   [
+    "Herhangi birine doğrudan gidebilir miyim?",
+    "Yalnızca haritaya güvenme. Saatler, bölümler ve hasta kabulü için önceden ara."
+   ],
+   [
+    "Liste tam mı?",
+    "Hayır. Acil servis etiketi dahil OpenStreetMap verileri eksik ya da eski olabilir."
+   ]
+  ]
+ },
+ "notice": "Acil durumda 112'yi ara. Veriler eksik ya da eski olabilir.",
+ "values": {
+  "yes": "evet",
+  "no": "hayır",
+  "limited": "kısıtlı",
+  "hospital": "hastane",
+  "clinic": "klinik"
+ },
+ "filters": {
+  "er": "🚑 Acil",
+  "hosp": "🏥 Hastane",
+  "wc": "♿ Erişilebilir"
+ }
+}

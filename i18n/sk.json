@@ -1,0 +1,57 @@
+{
+ "tagline": "nemocnice a kliniky v okolí",
+ "singular": "Zdravotnícke zariadenie",
+ "fields": {
+  "amenity": "Typ",
+  "emergency": "Urgentný príjem",
+  "operator": "Prevádzkovateľ",
+  "opening_hours": "Otváracie hodiny",
+  "phone": "Telefón",
+  "website": "Web",
+  "wheelchair": "Prístup na vozíku"
+ },
+ "reports": {
+  "ok": "✅ Funguje",
+  "closed": "🚪 Zatvorené",
+  "gone": "❌ Už neexistuje"
+ },
+ "landing": {
+  "headline": "Kde je najbližšia nemocnica?",
+  "lead": "Nemocnice a kliniky v Rumunsku tak, ako sú označené v OpenStreetMap. V stave núdze volaj 112.",
+  "cards": [
+   [
+    "🚑",
+    "V núdzi: 112",
+    "Ak je to vážne, nehľadaj na mape. Volaj 112 a riaď sa pokynmi."
+   ],
+   [
+    "🏥",
+    "Filtre",
+    "Zobraz len nemocnice alebo miesta označené ako s urgentným príjmom."
+   ]
+  ],
+  "faq": [
+   [
+    "Môžem prísť do ktoréhokoľvek z nich?",
+    "Nespoliehaj sa len na mapu. Vopred zavolaj a over si hodiny, oddelenia a podmienky príjmu."
+   ],
+   [
+    "Je zoznam úplný?",
+    "Nie. Údaje OpenStreetMap môžu chýbať alebo byť zastarané, vrátane označenia urgentného príjmu."
+   ]
+  ]
+ },
+ "notice": "V stave núdze volaj 112. Údaje môžu byť neúplné alebo zastarané.",
+ "values": {
+  "yes": "áno",
+  "no": "nie",
+  "limited": "obmedzene",
+  "hospital": "nemocnica",
+  "clinic": "klinika"
+ },
+ "filters": {
+  "er": "🚑 Urgent",
+  "hosp": "🏥 Nemocnica",
+  "wc": "♿ Bezbariérové"
+ }
+}

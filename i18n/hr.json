@@ -1,0 +1,57 @@
+{
+ "tagline": "bolnice i klinike blizu tebe",
+ "singular": "Zdravstvena ustanova",
+ "fields": {
+  "amenity": "Vrsta",
+  "emergency": "Hitni prijam",
+  "operator": "Upravitelj",
+  "opening_hours": "Radno vrijeme",
+  "phone": "Telefon",
+  "website": "Web-stranica",
+  "wheelchair": "Pristup kolicima"
+ },
+ "reports": {
+  "ok": "✅ Radi",
+  "closed": "🚪 Zatvoreno",
+  "gone": "❌ Više ne postoji"
+ },
+ "landing": {
+  "headline": "Gdje je najbliža bolnica?",
+  "lead": "Bolnice i klinike u Rumunjskoj, kako su označene u OpenStreetMap. U hitnom slučaju nazovi 112.",
+  "cards": [
+   [
+    "🚑",
+    "Hitni slučaj: 112",
+    "Ako je ozbiljno, nemoj tražiti po karti. Nazovi 112 i slijedi upute."
+   ],
+   [
+    "🏥",
+    "Filtri",
+    "Prikaži samo bolnice ili mjesta s oznakom hitnog prijama."
+   ]
+  ],
+  "faq": [
+   [
+    "Mogu li doći u bilo koju?",
+    "Ne oslanjaj se samo na kartu. Prije dolaska nazovi i pitaj za radno vrijeme, odjele i prijam."
+   ],
+   [
+    "Je li popis potpun?",
+    "Ne. Podaci OpenStreetMapa mogu nedostajati ili biti zastarjeli, uključujući oznaku hitnog prijama."
+   ]
+  ]
+ },
+ "notice": "U hitnom slučaju nazovi 112. Podaci mogu biti nepotpuni ili zastarjeli.",
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "djelomično",
+  "hospital": "bolnica",
+  "clinic": "klinika"
+ },
+ "filters": {
+  "er": "🚑 Hitna",
+  "hosp": "🏥 Bolnica",
+  "wc": "♿ Pristupačno"
+ }
+}

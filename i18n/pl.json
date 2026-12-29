@@ -1,0 +1,57 @@
+{
+ "tagline": "szpitale i przychodnie blisko ciebie",
+ "singular": "Placówka medyczna",
+ "fields": {
+  "amenity": "Typ",
+  "emergency": "Oddział ratunkowy",
+  "operator": "Zarządca",
+  "opening_hours": "Godziny",
+  "phone": "Telefon",
+  "website": "Strona WWW",
+  "wheelchair": "Dostęp dla wózków"
+ },
+ "reports": {
+  "ok": "✅ Działa",
+  "closed": "🚪 Zamknięte",
+  "gone": "❌ Już nie istnieje"
+ },
+ "landing": {
+  "headline": "Gdzie jest najbliższy szpital?",
+  "lead": "Szpitale i przychodnie w Rumunii, tak jak oznaczono je w OpenStreetMap. W nagłym wypadku dzwoń pod 112.",
+  "cards": [
+   [
+    "🚑",
+    "Nagły wypadek: 112",
+    "Gdy sprawa jest poważna, nie szukaj na mapie. Zadzwoń pod 112 i postępuj zgodnie z instrukcjami."
+   ],
+   [
+    "🏥",
+    "Filtry",
+    "Pokaż tylko szpitale lub miejsca oznaczone jako mające oddział ratunkowy."
+   ]
+  ],
+  "faq": [
+   [
+    "Czy można po prostu wejść do każdego z nich?",
+    "Nie polegaj wyłącznie na mapie. Zadzwoń wcześniej i zapytaj o godziny, oddziały i zasady przyjęć."
+   ],
+   [
+    "Czy lista jest kompletna?",
+    "Nie. Danych w OpenStreetMap może brakować lub mogą być nieaktualne, także oznaczenie oddziału ratunkowego."
+   ]
+  ]
+ },
+ "notice": "W nagłym wypadku dzwoń pod 112. Dane mogą być niekompletne lub nieaktualne.",
+ "values": {
+  "yes": "tak",
+  "no": "nie",
+  "limited": "częściowo",
+  "hospital": "szpital",
+  "clinic": "przychodnia"
+ },
+ "filters": {
+  "er": "🚑 Ratunkowe",
+  "hosp": "🏥 Szpital",
+  "wc": "♿ Dostępne"
+ }
+}

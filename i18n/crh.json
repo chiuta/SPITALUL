@@ -1,0 +1,57 @@
+{
+ "tagline": "yanıñdaki hastahaneler ve klinikalar",
+ "singular": "Tibbiy müessise",
+ "fields": {
+  "amenity": "Çeşit",
+  "emergency": "Aşığıç yardım bölügi",
+  "operator": "İşletici",
+  "opening_hours": "İş saatları",
+  "phone": "Telefon",
+  "website": "Sayt",
+  "wheelchair": "Tegerekli kürsünen irişim"
+ },
+ "reports": {
+  "ok": "✅ Çalışa",
+  "closed": "🚪 Qapalı",
+  "gone": "❌ Artıq yoq"
+ },
+ "landing": {
+  "headline": "Eñ yaqın hastahane qayda?",
+  "lead": "Romaniyada hastahaneler ve klinikalar, OpenStreetMap'te belgilengeni kibi. Aşığıç halda 112-ge telefon et.",
+  "cards": [
+   [
+    "🚑",
+    "Aşığıç hal: 112",
+    "Vaziyet ciddiy olsa, haritada qıdırma. 112-ge telefon et ve köstermelerni yerine ketir."
+   ],
+   [
+    "🏥",
+    "Süzgüçler",
+    "Tek hastahanelerni yaki aşığıç yardım bölügi belgilengen yerlerni köster."
+   ]
+  ],
+  "faq": [
+   [
+    "Er birine kirip olamı?",
+    "Tek haritağa güvenme. İş saatları, bölükler ve qabul şartları içün evelden telefon et."
+   ],
+   [
+    "Cedvel tolumı?",
+    "Yoq. OpenStreetMap malümatı eksik yaki eski olmaq mümkün, aşığıç yardım belgisi de."
+   ]
+  ]
+ },
+ "notice": "Aşığıç halda 112-ge telefon et. Malümat eksik yaki eski olmaq mümkün.",
+ "values": {
+  "yes": "ebet",
+  "no": "yoq",
+  "limited": "qısmen",
+  "hospital": "hastahane",
+  "clinic": "klinika"
+ },
+ "filters": {
+  "er": "🚑 Aşığıç yardım",
+  "hosp": "🏥 Hastahane",
+  "wc": "♿ İrişimli"
+ }
+}

@@ -1,0 +1,315 @@
+{
+  "id": "spitalul",
+  "name": "SPITALUL",
+  "tagline": "spitale și clinici aproape de tine",
+  "singular": "Unitate medicală",
+  "icon": "🏥",
+  "color": "#8e0033",
+  "data": "https://chiuta.ro/vatra-date/spitalul/",
+  "tag": "vatra-spitalul",
+  "version": "0.6.0",
+  "notice": "În urgență sună 112. Datele pot fi incomplete sau vechi.",
+  "fields": {
+    "amenity": "Tip",
+    "emergency": "Primiri urgențe",
+    "operator": "Administrator",
+    "opening_hours": "Program",
+    "phone": "Telefon",
+    "website": "Site",
+    "wheelchair": "Acces cu scaun rulant"
+  },
+  "values": {
+    "yes": "da",
+    "no": "nu",
+    "limited": "parțial",
+    "hospital": "spital",
+    "clinic": "clinică"
+  },
+  "reports": {
+    "ok": "✅ Funcționează",
+    "closed": "🚪 Închis",
+    "gone": "❌ Nu mai există"
+  },
+  "bad": [
+    "closed",
+    "gone"
+  ],
+  "filters": [
+    {
+      "id": "er",
+      "tag": "emergency",
+      "value": "yes",
+      "label": "🚑 Urgențe"
+    },
+    {
+      "id": "hosp",
+      "tag": "amenity",
+      "value": "hospital",
+      "label": "🏥 Spital"
+    },
+    {
+      "id": "wc",
+      "tag": "wheelchair",
+      "value": "yes",
+      "label": "♿ Accesibil"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "hospitals and clinics near you",
+      "singular": "Medical facility",
+      "notice": "In an emergency call 112. Data may be incomplete or outdated.",
+      "fields": {
+        "amenity": "Type",
+        "emergency": "Emergency department",
+        "operator": "Operator",
+        "opening_hours": "Hours",
+        "phone": "Phone",
+        "website": "Website",
+        "wheelchair": "Wheelchair access"
+      },
+      "values": {
+        "yes": "yes",
+        "no": "no",
+        "limited": "limited",
+        "hospital": "hospital",
+        "clinic": "clinic"
+      },
+      "reports": {
+        "ok": "✅ Working",
+        "closed": "🚪 Closed",
+        "gone": "❌ No longer there"
+      },
+      "filters": {
+        "er": "🚑 Emergency",
+        "hosp": "🏥 Hospital",
+        "wc": "♿ Accessible"
+      }
+    },
+    "hu": {
+      "tagline": "kórházak és klinikák a közeledben",
+      "singular": "Egészségügyi intézmény",
+      "notice": "Vészhelyzetben hívd a 112-t. Az adatok hiányosak vagy elavultak lehetnek.",
+      "fields": {
+        "amenity": "Típus",
+        "emergency": "Sürgősségi ellátás",
+        "operator": "Üzemeltető",
+        "opening_hours": "Nyitvatartás",
+        "phone": "Telefon",
+        "website": "Weboldal",
+        "wheelchair": "Kerekesszékkel"
+      },
+      "values": {
+        "yes": "igen",
+        "no": "nem",
+        "limited": "részben",
+        "hospital": "kórház",
+        "clinic": "klinika"
+      },
+      "reports": {
+        "ok": "✅ Működik",
+        "closed": "🚪 Zárva",
+        "gone": "❌ Már nincs itt"
+      },
+      "filters": {
+        "er": "🚑 Sürgősségi",
+        "hosp": "🏥 Kórház",
+        "wc": "♿ Akadálymentes"
+      }
+    },
+    "de": {
+      "tagline": "Krankenhäuser und Kliniken in der Nähe",
+      "singular": "Medizinische Einrichtung",
+      "notice": "Im Notfall 112 anrufen. Die Daten können unvollständig oder veraltet sein.",
+      "fields": {
+        "amenity": "Art",
+        "emergency": "Notaufnahme",
+        "operator": "Betreiber",
+        "opening_hours": "Öffnungszeiten",
+        "phone": "Telefon",
+        "website": "Webseite",
+        "wheelchair": "Rollstuhlzugang"
+      },
+      "values": {
+        "yes": "ja",
+        "no": "nein",
+        "limited": "eingeschränkt",
+        "hospital": "Krankenhaus",
+        "clinic": "Klinik"
+      },
+      "reports": {
+        "ok": "✅ Funktioniert",
+        "closed": "🚪 Geschlossen",
+        "gone": "❌ Gibt es nicht mehr"
+      },
+      "filters": {
+        "er": "🚑 Notaufnahme",
+        "hosp": "🏥 Krankenhaus",
+        "wc": "♿ Barrierefrei"
+      }
+    },
+    "fr": {
+      "tagline": "hôpitaux et cliniques près de vous",
+      "singular": "Établissement de santé",
+      "notice": "En cas d’urgence, appelez le 112. Les données peuvent être incomplètes ou anciennes.",
+      "fields": {
+        "amenity": "Type",
+        "emergency": "Urgences",
+        "operator": "Exploitant",
+        "opening_hours": "Horaires",
+        "phone": "Téléphone",
+        "website": "Site web",
+        "wheelchair": "Accès fauteuil"
+      },
+      "values": {
+        "yes": "oui",
+        "no": "non",
+        "limited": "partiel",
+        "hospital": "hôpital",
+        "clinic": "clinique"
+      },
+      "reports": {
+        "ok": "✅ Fonctionne",
+        "closed": "🚪 Fermé",
+        "gone": "❌ N’existe plus"
+      },
+      "filters": {
+        "er": "🚑 Urgences",
+        "hosp": "🏥 Hôpital",
+        "wc": "♿ Accessible"
+      }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Unde e cel mai apropiat spital?",
+      "lead": "Spitale și clinici din România, așa cum sunt marcate în OpenStreetMap. În urgență sună 112.",
+      "cards": [
+        [
+          "🚑",
+          "În urgență: 112",
+          "Nu căuta pe hartă când e grav. Sună la 112 și urmează indicațiile."
+        ],
+        [
+          "🏥",
+          "Filtre",
+          "Arată doar spitalele sau locurile marcate cu primiri urgențe."
+        ]
+      ],
+      "faq": [
+        [
+          "Pot merge oriunde apare pe hartă?",
+          "Nu te baza doar pe hartă. Sună înainte pentru program, secții și condiții de primire."
+        ],
+        [
+          "Lista e completă?",
+          "Nu. Datele OpenStreetMap pot lipsi sau fi vechi, inclusiv marcajul de urgențe."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Where is the nearest hospital?",
+      "lead": "Hospitals and clinics in Romania, as tagged in OpenStreetMap. In an emergency call 112.",
+      "cards": [
+        [
+          "🚑",
+          "Emergency: 112",
+          "If it is serious, do not search a map. Call 112 and follow instructions."
+        ],
+        [
+          "🏥",
+          "Filters",
+          "Show only hospitals or places tagged with an emergency department."
+        ]
+      ],
+      "faq": [
+        [
+          "Can I walk into any of them?",
+          "Do not rely on the map alone. Call ahead about hours, departments and admission."
+        ],
+        [
+          "Is the list complete?",
+          "No. OpenStreetMap data can be missing or outdated, including the emergency tag."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Hol a legközelebbi kórház?",
+      "lead": "Romániai kórházak és klinikák az OpenStreetMap jelölései szerint. Vészhelyzetben hívd a 112-t.",
+      "cards": [
+        [
+          "🚑",
+          "Vészhelyzet: 112",
+          "Súlyos esetben ne a térképet böngészd. Hívd a 112-t."
+        ],
+        [
+          "🏥",
+          "Szűrők",
+          "Csak a kórházak vagy a sürgősségi ellátásként jelölt helyek."
+        ]
+      ],
+      "faq": [
+        [
+          "Bármelyikbe bemehetek?",
+          "Ne csak a térképre hagyatkozz. Előtte telefonálj a nyitvatartás és a fogadás miatt."
+        ],
+        [
+          "Teljes a lista?",
+          "Nem. Az adatok hiányosak vagy elavultak lehetnek, a sürgősségi jelölés is."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wo ist das nächste Krankenhaus?",
+      "lead": "Krankenhäuser und Kliniken in Rumänien laut OpenStreetMap. Im Notfall 112 anrufen.",
+      "cards": [
+        [
+          "🚑",
+          "Notfall: 112",
+          "Im Ernstfall nicht auf der Karte suchen. 112 anrufen."
+        ],
+        [
+          "🏥",
+          "Filter",
+          "Nur Krankenhäuser oder Orte mit eingetragener Notaufnahme."
+        ]
+      ],
+      "faq": [
+        [
+          "Kann ich überall hingehen?",
+          "Verlass dich nicht nur auf die Karte. Vorher wegen Zeiten und Aufnahme anrufen."
+        ],
+        [
+          "Ist die Liste vollständig?",
+          "Nein. Daten können fehlen oder veraltet sein, auch der Notaufnahme-Eintrag."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Où est l’hôpital le plus proche ?",
+      "lead": "Hôpitaux et cliniques de Roumanie selon OpenStreetMap. En cas d’urgence, appelez le 112.",
+      "cards": [
+        [
+          "🚑",
+          "Urgence : 112",
+          "En cas grave, ne cherchez pas sur une carte. Appelez le 112."
+        ],
+        [
+          "🏥",
+          "Filtres",
+          "Affichez les hôpitaux ou les lieux indiqués avec des urgences."
+        ]
+      ],
+      "faq": [
+        [
+          "Puis-je aller partout ?",
+          "Ne vous fiez pas à la seule carte. Appelez avant pour les horaires et l’admission."
+        ],
+        [
+          "La liste est-elle complète ?",
+          "Non. Les données peuvent manquer ou être anciennes, y compris pour les urgences."
+        ]
+      ]
+    }
+  }
+}

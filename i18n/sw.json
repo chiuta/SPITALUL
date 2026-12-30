@@ -1,0 +1,57 @@
+{
+ "tagline": "hospitali na kliniki karibu nawe",
+ "singular": "Kituo cha afya",
+ "fields": {
+  "amenity": "Aina",
+  "emergency": "Idara ya dharura",
+  "operator": "Mwendeshaji",
+  "opening_hours": "Saa za kazi",
+  "phone": "Simu",
+  "website": "Tovuti",
+  "wheelchair": "Ufikiaji wa kiti cha magurudumu"
+ },
+ "reports": {
+  "ok": "✅ Inafanya kazi",
+  "closed": "🚪 Imefungwa",
+  "gone": "❌ Halipo tena"
+ },
+ "landing": {
+  "headline": "Hospitali iliyo karibu iko wapi?",
+  "lead": "Hospitali na kliniki nchini Romania, kama zilivyowekwa katika OpenStreetMap. Katika dharura piga 112.",
+  "cards": [
+   [
+    "🚑",
+    "Dharura: 112",
+    "Kama ni hali mbaya, usitafute kwenye ramani. Piga 112 na ufuate maelekezo."
+   ],
+   [
+    "🏥",
+    "Vichujio",
+    "Onyesha tu hospitali au mahali penye alama ya idara ya dharura."
+   ]
+  ],
+  "faq": [
+   [
+    "Naweza kuingia yoyote bila miadi?",
+    "Usitegemee ramani peke yake. Piga simu kwanza kuhusu saa, idara na kupokelewa."
+   ],
+   [
+    "Je, orodha ni kamili?",
+    "Hapana. Data ya OpenStreetMap inaweza kukosekana au kupitwa na wakati, ikiwemo alama ya dharura."
+   ]
+  ]
+ },
+ "notice": "Katika dharura piga 112. Data huenda si kamili au imepitwa na wakati.",
+ "values": {
+  "yes": "ndiyo",
+  "no": "hapana",
+  "limited": "kwa kiasi",
+  "hospital": "hospitali",
+  "clinic": "kliniki"
+ },
+ "filters": {
+  "er": "🚑 Dharura",
+  "hosp": "🏥 Hospitali",
+  "wc": "♿ Inafikika"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "tagline": "rumah sakit dan klinik di dekat Anda",
+ "singular": "Fasilitas medis",
+ "fields": {
+  "amenity": "Jenis",
+  "emergency": "Instalasi gawat darurat",
+  "operator": "Operator",
+  "opening_hours": "Jam buka",
+  "phone": "Telepon",
+  "website": "Situs web",
+  "wheelchair": "Akses kursi roda"
+ },
+ "reports": {
+  "ok": "✅ Berfungsi",
+  "closed": "🚪 Tutup",
+  "gone": "❌ Sudah tidak ada"
+ },
+ "landing": {
+  "headline": "Di mana rumah sakit terdekat?",
+  "lead": "Rumah sakit dan klinik di Rumania, sebagaimana ditandai di OpenStreetMap. Dalam keadaan darurat telepon 112.",
+  "cards": [
+   [
+    "🚑",
+    "Darurat: 112",
+    "Jika serius, jangan mencari di peta. Telepon 112 dan ikuti petunjuk."
+   ],
+   [
+    "🏥",
+    "Filter",
+    "Tampilkan hanya rumah sakit atau tempat yang ditandai punya instalasi gawat darurat."
+   ]
+  ],
+  "faq": [
+   [
+    "Bisakah saya langsung datang ke semuanya?",
+    "Jangan hanya mengandalkan peta. Telepon dulu soal jam, bagian, dan penerimaan pasien."
+   ],
+   [
+    "Apakah daftarnya lengkap?",
+    "Tidak. Data OpenStreetMap bisa tidak ada atau usang, termasuk penanda gawat darurat."
+   ]
+  ]
+ },
+ "notice": "Dalam keadaan darurat telepon 112. Data bisa tidak lengkap atau usang.",
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terbatas",
+  "hospital": "rumah sakit",
+  "clinic": "klinik"
+ },
+ "filters": {
+  "er": "🚑 Gawat darurat",
+  "hosp": "🏥 Rumah sakit",
+  "wc": "♿ Dapat diakses"
+ }
+}

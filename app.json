@@ -7,7 +7,7 @@
   "color": "#8e0033",
   "data": "https://chiuta.ro/vatra-date/spitalul/",
   "tag": "vatra-spitalul",
-  "version": "0.15.0",
+  "version": "0.16.0",
   "notice": "În urgență sună 112. Datele pot fi incomplete sau vechi.",
   "fields": {
     "amenity": "Tip",

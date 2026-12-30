@@ -1,0 +1,57 @@
+{
+ "tagline": "hospital dan klinik berdekatan anda",
+ "singular": "Unit perubatan",
+ "fields": {
+  "amenity": "Jenis",
+  "emergency": "Jabatan kecemasan",
+  "operator": "Pengendali",
+  "opening_hours": "Waktu operasi",
+  "phone": "Telefon",
+  "website": "Laman web",
+  "wheelchair": "Akses kerusi roda"
+ },
+ "reports": {
+  "ok": "✅ Berfungsi",
+  "closed": "🚪 Tutup",
+  "gone": "❌ Sudah tiada di situ"
+ },
+ "landing": {
+  "headline": "Di mana hospital terdekat?",
+  "lead": "Hospital dan klinik di Romania, seperti ditandakan di OpenStreetMap. Dalam kecemasan telefon 112.",
+  "cards": [
+   [
+    "🚑",
+    "Kecemasan: 112",
+    "Jika serius, jangan cari di peta. Telefon 112 dan ikut arahan."
+   ],
+   [
+    "🏥",
+    "Penapis",
+    "Papar hanya hospital atau tempat bertanda jabatan kecemasan."
+   ]
+  ],
+  "faq": [
+   [
+    "Bolehkah saya terus pergi ke mana-mana?",
+    "Jangan bergantung pada peta sahaja. Telefon dahulu tentang waktu, jabatan dan kemasukan."
+   ],
+   [
+    "Adakah senarai ini lengkap?",
+    "Tidak. Data OpenStreetMap mungkin tiada atau lapuk, termasuk tanda kecemasan."
+   ]
+  ]
+ },
+ "notice": "Dalam kecemasan telefon 112. Data mungkin tidak lengkap atau lapuk.",
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terhad",
+  "hospital": "hospital",
+  "clinic": "klinik"
+ },
+ "filters": {
+  "er": "🚑 Kecemasan",
+  "hosp": "🏥 Hospital",
+  "wc": "♿ Mudah diakses"
+ }
+}

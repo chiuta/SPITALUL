@@ -1,0 +1,57 @@
+{
+ "tagline": "yaxınlığınızdakı xəstəxanalar və klinikalar",
+ "singular": "Tibb müəssisəsi",
+ "fields": {
+  "amenity": "Növ",
+  "emergency": "Təcili yardım şöbəsi",
+  "operator": "Operator",
+  "opening_hours": "İş saatları",
+  "phone": "Telefon",
+  "website": "Veb-sayt",
+  "wheelchair": "Əlil arabası ilə giriş"
+ },
+ "reports": {
+  "ok": "✅ İşləyir",
+  "closed": "🚪 Bağlıdır",
+  "gone": "❌ Artıq orada deyil"
+ },
+ "landing": {
+  "headline": "Ən yaxın xəstəxana haradadır?",
+  "lead": "Rumıniyada OpenStreetMap-də qeyd edildiyi kimi xəstəxanalar və klinikalar. Təcili halda 112-yə zəng edin.",
+  "cards": [
+   [
+    "🚑",
+    "Təcili yardım: 112",
+    "Vəziyyət ciddidirsə, xəritədə axtarmayın. 112-yə zəng edin və göstərişlərə əməl edin."
+   ],
+   [
+    "🏥",
+    "Filtrlər",
+    "Yalnız təcili yardım şöbəsi ilə qeyd edilmiş xəstəxana və ya yerləri göstər."
+   ]
+  ],
+  "faq": [
+   [
+    "Onların hər hansı birinə birbaşa gedə bilərəmmi?",
+    "Yalnız xəritəyə güvənməyin. İş saatları, şöbələr və qəbul barədə əvvəlcədən zəng edib öyrənin."
+   ],
+   [
+    "Siyahı tamdırmı?",
+    "Xeyr. OpenStreetMap məlumatları, o cümlədən təcili yardım qeydi natamam və ya köhnəlmiş ola bilər."
+   ]
+  ]
+ },
+ "notice": "Təcili halda 112-yə zəng edin. Məlumat natamam və ya köhnəlmiş ola bilər.",
+ "values": {
+  "yes": "bəli",
+  "no": "xeyr",
+  "limited": "məhdud",
+  "hospital": "xəstəxana",
+  "clinic": "klinika"
+ },
+ "filters": {
+  "er": "🚑 Təcili yardım",
+  "hosp": "🏥 Xəstəxana",
+  "wc": "♿ Əlçatan"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "tagline": "cisbitaallo iyo rugo caafimaad oo kuu dhow",
+ "singular": "Xarun caafimaad",
+ "fields": {
+  "amenity": "Nooca",
+  "emergency": "Qaybta gurmadka degdegga ah",
+  "operator": "Hawlwadeenka",
+  "opening_hours": "Saacadaha",
+  "phone": "Telefoon",
+  "website": "Mareeg",
+  "wheelchair": "Gelitaanka kursiga curyaanka"
+ },
+ "reports": {
+  "ok": "✅ Wuu shaqeynayaa",
+  "closed": "🚪 Wuu xiran yahay",
+  "gone": "❌ Hadda halkaas ma yaal"
+ },
+ "landing": {
+  "headline": "Xaggee yahay cisbitaalka ugu dhow?",
+  "lead": "Cisbitaallada iyo rugaha caafimaadka ee Romania, sida ay ugu calaamadsan yihiin OpenStreetMap. Xaalad degdeg ah wac 112.",
+  "cards": [
+   [
+    "🚑",
+    "Xaalad degdeg: 112",
+    "Haddii ay halis tahay, khariidad ha ka raadin. Wac 112 oo raac tilmaamaha."
+   ],
+   [
+    "🏥",
+    "Shaandhooyin",
+    "Muuji kaliya cisbitaallada ama goobaha loo calaamadiyay inay leeyihiin qaybta gurmadka degdegga ah."
+   ]
+  ],
+  "faq": [
+   [
+    "Mid kasta ma iska geli karaa?",
+    "Khariidadda keligeed ha ku tiirsanaan. Horay u soo wac si aad wax uga ogaato saacadaha, qaybaha iyo qaabilaadda."
+   ],
+   [
+    "Liisku ma dhammaystiran yahay?",
+    "Maya. Xogta OpenStreetMap way ka maqnaan kartaa ama way duugoobi kartaa, oo ay ku jirto calaamadda gurmadka degdegga ah."
+   ]
+  ]
+ },
+ "notice": "Xaalad degdeg ah wac 112. Xogtu waxaa laga yaabaa inaysan dhammaystirnayn ama ay duugowday.",
+ "values": {
+  "yes": "haa",
+  "no": "maya",
+  "limited": "xaddidan",
+  "hospital": "cisbitaal",
+  "clinic": "rug caafimaad"
+ },
+ "filters": {
+  "er": "🚑 Degdeg",
+  "hosp": "🏥 Cisbitaal",
+  "wc": "♿ Waa la geli karaa"
+ }
+}

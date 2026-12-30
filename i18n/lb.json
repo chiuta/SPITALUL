@@ -1,0 +1,57 @@
+{
+ "tagline": "Spideeler a Klinicken an Ärer Géigend",
+ "singular": "Medezinesch Ariichtung",
+ "fields": {
+  "amenity": "Typ",
+  "emergency": "Noutopnam",
+  "operator": "Bedreiwer",
+  "opening_hours": "Ëffnungszäiten",
+  "phone": "Telefon",
+  "website": "Website",
+  "wheelchair": "Zougang mam Rollstull"
+ },
+ "reports": {
+  "ok": "✅ Funktionéiert",
+  "closed": "🚪 Zou",
+  "gone": "❌ Net méi do"
+ },
+ "landing": {
+  "headline": "Wou ass dat noost Spidol?",
+  "lead": "Spideeler a Klinicken a Rumänien, wéi an OpenStreetMap agedroen. Am Noutfall rufft den 112 un.",
+  "cards": [
+   [
+    "🚑",
+    "Noutfall: 112",
+    "Wann et eescht ass, sicht net op enger Kaart. Rufft den 112 un a befollegt d'Uweisungen."
+   ],
+   [
+    "🏥",
+    "Filteren",
+    "Nëmme Spideeler oder Plaze weisen, déi mat enger Noutopnam agedroe sinn."
+   ]
+  ],
+  "faq": [
+   [
+    "Kann ech an all eenzelt einfach eragoen?",
+    "Verloosst Iech net nëmmen op d'Kaart. Frot am Viraus telefonesch no Ëffnungszäiten, Servicer an Opnam."
+   ],
+   [
+    "Ass d'Lëscht komplett?",
+    "Nee. D'Date vun OpenStreetMap kënne feelen oder iwwerholl sinn, och d'Markéierung vum Noutfall."
+   ]
+  ]
+ },
+ "notice": "Am Noutfall rufft den 112 un. D'Date kënnen onvollstänneg oder iwwerholl sinn.",
+ "values": {
+  "yes": "jo",
+  "no": "nee",
+  "limited": "limitéiert",
+  "hospital": "Spidol",
+  "clinic": "Klinick"
+ },
+ "filters": {
+  "er": "🚑 Noutfall",
+  "hosp": "🏥 Spidol",
+  "wc": "♿ Zougänglech"
+ }
+}

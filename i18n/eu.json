@@ -1,0 +1,57 @@
+{
+ "tagline": "inguruko ospitaleak eta klinikak",
+ "singular": "Osasun-zentroa",
+ "fields": {
+  "amenity": "Mota",
+  "emergency": "Larrialdi-zerbitzua",
+  "operator": "Operadorea",
+  "opening_hours": "Ordutegia",
+  "phone": "Telefonoa",
+  "website": "Webgunea",
+  "wheelchair": "Gurpil-aulkiarentzako sarbidea"
+ },
+ "reports": {
+  "ok": "✅ Badabil",
+  "closed": "🚪 Itxita",
+  "gone": "❌ Jada ez dago"
+ },
+ "landing": {
+  "headline": "Non dago ospitale hurbilena?",
+  "lead": "Errumaniako ospitaleak eta klinikak, OpenStreetMap-en etiketatutakoak. Larrialdi batean deitu 112ra.",
+  "cards": [
+   [
+    "🚑",
+    "Larrialdiak: 112",
+    "Larria bada, ez bilatu mapa batean. Deitu 112ra eta jarraitu argibideak."
+   ],
+   [
+    "🏥",
+    "Iragazkiak",
+    "Erakutsi ospitaleak edo larrialdi-zerbitzua duten lekuak bakarrik."
+   ]
+  ],
+  "faq": [
+   [
+    "Haietako edozeinetan sar naiteke zuzenean?",
+    "Ez fidatu mapaz bakarrik. Deitu aldez aurretik ordutegiei, zerbitzuei eta onarpenari buruz galdetzeko."
+   ],
+   [
+    "Zerrenda osoa da?",
+    "Ez. OpenStreetMap-en datuak falta daitezke edo zaharkituta egon, larrialdi-etiketa barne."
+   ]
+  ]
+ },
+ "notice": "Larrialdi batean deitu 112ra. Datuak osatu gabe edo zaharkituta egon daitezke.",
+ "values": {
+  "yes": "bai",
+  "no": "ez",
+  "limited": "mugatua",
+  "hospital": "ospitalea",
+  "clinic": "klinika"
+ },
+ "filters": {
+  "er": "🚑 Larrialdiak",
+  "hosp": "🏥 Ospitalea",
+  "wc": "♿ Irisgarria"
+ }
+}

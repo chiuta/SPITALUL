@@ -1,0 +1,57 @@
+{
+ "tagline": "nexweşxane û klînîkên nêzîkî te",
+ "singular": "Saziya tenduristiyê",
+ "fields": {
+  "amenity": "Cure",
+  "emergency": "Beşa awarte",
+  "operator": "Operator",
+  "opening_hours": "Demjimêr",
+  "phone": "Telefon",
+  "website": "Malper",
+  "wheelchair": "Gihîştina bi kursiya bi teker"
+ },
+ "reports": {
+  "ok": "✅ Dixebite",
+  "closed": "🚪 Girtî",
+  "gone": "❌ Êdî li wir tune"
+ },
+ "landing": {
+  "headline": "Nexweşxaneya herî nêzîk li ku ye?",
+  "lead": "Nexweşxane û klînîkên li Romanyayê, wek ku di OpenStreetMap de hatine nîşankirin. Di rewşa awarte de telefonî 112 bike.",
+  "cards": [
+   [
+    "🚑",
+    "Rewşa awarte: 112",
+    "Heke rewş giran be, li nexşeyê negere. Telefonî 112 bike û li gorî talîmatan tevbigere."
+   ],
+   [
+    "🏥",
+    "Parzûn",
+    "Tenê nexweşxane an cihên ku bi beşa awarte hatine nîşankirin nîşan bide."
+   ]
+  ],
+  "faq": [
+   [
+    "Ez dikarim rasterast biçim her yekê ji wan?",
+    "Tenê xwe nespêre nexşeyê. Ji bo demjimêr, beş û qebûlkirinê berê telefon bike."
+   ],
+   [
+    "Lîste temam e?",
+    "Na. Daneyên OpenStreetMap dibe ku kêm an kevn bin, nîşana awarte jî di nav de."
+   ]
+  ]
+ },
+ "notice": "Di rewşa awarte de telefonî 112 bike. Dibe ku dane netemam an kevn bin.",
+ "values": {
+  "yes": "erê",
+  "no": "na",
+  "limited": "sînordar",
+  "hospital": "nexweşxane",
+  "clinic": "klînîk"
+ },
+ "filters": {
+  "er": "🚑 Awarte",
+  "hosp": "🏥 Nexweşxane",
+  "wc": "♿ Gihîştbar"
+ }
+}

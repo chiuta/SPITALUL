@@ -1,0 +1,57 @@
+{
+ "tagline": "hospitais e clínicas preto de ti",
+ "singular": "Centro sanitario",
+ "fields": {
+  "amenity": "Tipo",
+  "emergency": "Servizo de urxencias",
+  "operator": "Operador",
+  "opening_hours": "Horario",
+  "phone": "Teléfono",
+  "website": "Sitio web",
+  "wheelchair": "Acceso en cadeira de rodas"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "closed": "🚪 Pechado",
+  "gone": "❌ Xa non existe"
+ },
+ "landing": {
+  "headline": "Onde está o hospital máis próximo?",
+  "lead": "Hospitais e clínicas de Romanía, segundo están etiquetados en OpenStreetMap. En caso de emerxencia chama ao 112.",
+  "cards": [
+   [
+    "🚑",
+    "Emerxencias: 112",
+    "Se é grave, non busques nun mapa. Chama ao 112 e segue as instrucións."
+   ],
+   [
+    "🏥",
+    "Filtros",
+    "Amosar só hospitais ou lugares etiquetados con servizo de urxencias."
+   ]
+  ],
+  "faq": [
+   [
+    "Podo entrar en calquera deles sen cita?",
+    "Non te fíes só do mapa. Chama antes para preguntar por horarios, servizos e ingreso."
+   ],
+   [
+    "Está completa a lista?",
+    "Non. Os datos de OpenStreetMap poden faltar ou estar desactualizados, incluída a etiqueta de urxencias."
+   ]
+  ]
+ },
+ "notice": "En caso de emerxencia chama ao 112. Os datos poden estar incompletos ou desactualizados.",
+ "values": {
+  "yes": "si",
+  "no": "non",
+  "limited": "limitado",
+  "hospital": "hospital",
+  "clinic": "clínica"
+ },
+ "filters": {
+  "er": "🚑 Urxencias",
+  "hosp": "🏥 Hospital",
+  "wc": "♿ Accesible"
+ }
+}

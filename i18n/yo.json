@@ -1,0 +1,57 @@
+{
+ "tagline": "àwọn ilé ìwòsàn àti ilé ìtọ́jú nítòsí rẹ",
+ "singular": "Ibi ìtọ́jú ìlera",
+ "fields": {
+  "amenity": "Irú",
+  "emergency": "Ẹ̀ka pàjáwìrì",
+  "operator": "Olùṣàkóso",
+  "opening_hours": "Àwọn wákàtí",
+  "phone": "Fóònù",
+  "website": "Ojúlé wẹ́ẹ̀bù",
+  "wheelchair": "Ìwọlé fún kẹ̀kẹ́ arọ"
+ },
+ "reports": {
+  "ok": "✅ Ó ń ṣiṣẹ́",
+  "closed": "🚪 Ó ti pa",
+  "gone": "❌ Kò sí níbẹ̀ mọ́"
+ },
+ "landing": {
+  "headline": "Níbo ni ilé ìwòsàn tó súnmọ́ jù wà?",
+  "lead": "Àwọn ilé ìwòsàn àti ilé ìtọ́jú ní Romania, gẹ́gẹ́ bí a ṣe sàmì sí wọn nínú OpenStreetMap. Ní pàjáwìrì, pe 112.",
+  "cards": [
+   [
+    "🚑",
+    "Pàjáwìrì: 112",
+    "Tí ó bá le, má ṣe wá inú máàpù. Pe 112 kí o sì tẹ̀lé àwọn ìtọ́ni."
+   ],
+   [
+    "🏥",
+    "Àwọn asẹ́",
+    "Fi àwọn ilé ìwòsàn tàbí ibi tí a sàmì sí pé wọ́n ní ẹ̀ka pàjáwìrì nìkan hàn."
+   ]
+  ],
+  "faq": [
+   [
+    "Ṣé mo lè rìn wọ inú èyíkéyìí nínú wọn?",
+    "Má ṣe gbẹ́kẹ̀lé máàpù nìkan. Kọ́kọ́ pè láti béèrè nípa wákàtí, àwọn ẹ̀ka àti gbígbàwọlé."
+   ],
+   [
+    "Ṣé àkójọ náà pé?",
+    "Rárá. Dátà OpenStreetMap lè máà sí tàbí kí ó ti pẹ́, títí kan àmì pàjáwìrì."
+   ]
+  ]
+ },
+ "notice": "Ní pàjáwìrì, pe 112. Dátà lè máà pé tàbí kí ó ti pẹ́.",
+ "values": {
+  "yes": "bẹ́ẹ̀ni",
+  "no": "rárá",
+  "limited": "ó ní ààlà",
+  "hospital": "ilé ìwòsàn",
+  "clinic": "ilé ìtọ́jú"
+ },
+ "filters": {
+  "er": "🚑 Pàjáwìrì",
+  "hosp": "🏥 Ilé ìwòsàn",
+  "wc": "♿ Ó ṣeé dé"
+ }
+}

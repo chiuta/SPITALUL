@@ -1,0 +1,57 @@
+{
+ "tagline": "izibhedlela nemitholampilo eduze nawe",
+ "singular": "Isikhungo sezempilo",
+ "fields": {
+  "amenity": "Uhlobo",
+  "emergency": "Umnyango wezimo eziphuthumayo",
+  "operator": "Umsebenzisi ophethe",
+  "opening_hours": "Amahora",
+  "phone": "Ucingo",
+  "website": "Iwebhusayithi",
+  "wheelchair": "Ukufinyeleleka ngesihlalo sabakhubazekile"
+ },
+ "reports": {
+  "ok": "✅ Iyasebenza",
+  "closed": "🚪 Kuvaliwe",
+  "gone": "❌ Ayisekho lapho"
+ },
+ "landing": {
+  "headline": "Sikuphi isibhedlela esiseduze kakhulu?",
+  "lead": "Izibhedlela nemitholampilo eRomania, njengoba kumakiwe ku-OpenStreetMap. Esimweni esiphuthumayo shayela u-112.",
+  "cards": [
+   [
+    "🚑",
+    "Isimo esiphuthumayo: 112",
+    "Uma kubucayi, ungafuni emephini. Shayela u-112 futhi ulandele iziqondiso."
+   ],
+   [
+    "🏥",
+    "Izihlungi",
+    "Bonisa kuphela izibhedlela noma izindawo ezimakwe njengezinomnyango wezimo eziphuthumayo."
+   ]
+  ],
+  "faq": [
+   [
+    "Ingabe ngingangena kunoma isiphi sazo?",
+    "Ungathembeli emephini kuphela. Shaya ucingo kusengaphambili ubuze ngamahora, iminyango nokwamukelwa."
+   ],
+   [
+    "Ingabe uhlu luphelele?",
+    "Cha. Idatha ye-OpenStreetMap kungenzeka ishode noma iphelelwe yisikhathi, kuhlanganise nethegi yezimo eziphuthumayo."
+   ]
+  ]
+ },
+ "notice": "Esimweni esiphuthumayo shayela u-112. Idatha kungenzeka ayiphelele noma iphelelwe yisikhathi.",
+ "values": {
+  "yes": "yebo",
+  "no": "cha",
+  "limited": "kulinganiselwe",
+  "hospital": "isibhedlela",
+  "clinic": "umtholampilo"
+ },
+ "filters": {
+  "er": "🚑 Izimo eziphuthumayo",
+  "hosp": "🏥 Isibhedlela",
+  "wc": "♿ Iyafinyeleleka"
+ }
+}

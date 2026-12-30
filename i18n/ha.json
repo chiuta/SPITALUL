@@ -1,0 +1,57 @@
+{
+ "tagline": "asibitoci da dakunan shan magani kusa da kai",
+ "singular": "Cibiyar lafiya",
+ "fields": {
+  "amenity": "Iri",
+  "emergency": "Sashen gaggawa",
+  "operator": "Mai gudanarwa",
+  "opening_hours": "Lokutan aiki",
+  "phone": "Waya",
+  "website": "Shafin yanar gizo",
+  "wheelchair": "Shigar keken guragu"
+ },
+ "reports": {
+  "ok": "✅ Yana aiki",
+  "closed": "🚪 A rufe",
+  "gone": "❌ Ba ta nan kuma"
+ },
+ "landing": {
+  "headline": "Ina asibiti mafi kusa?",
+  "lead": "Asibitoci da dakunan shan magani a Romania, kamar yadda aka yi musu alama a OpenStreetMap. A lokacin gaggawa kira 112.",
+  "cards": [
+   [
+    "🚑",
+    "Gaggawa: 112",
+    "Idan abin ya yi tsanani, kada ka tsaya neman taswira. Kira 112 ka bi umarni."
+   ],
+   [
+    "🏥",
+    "Matata",
+    "Nuna asibitoci ko wuraren da aka yi wa alamar sashen gaggawa kawai."
+   ]
+  ],
+  "faq": [
+   [
+    "Zan iya shiga kowanne kai tsaye?",
+    "Kada ka dogara ga taswirar kaɗai. Kira tun kafin ka je game da lokutan aiki, sassa da karɓar marasa lafiya."
+   ],
+   [
+    "Shin jerin ya cika?",
+    "A'a. Bayanan OpenStreetMap na iya rasa ko su tsufa, har da alamar gaggawa."
+   ]
+  ]
+ },
+ "notice": "A lokacin gaggawa kira 112. Bayanai na iya zama marasa cika ko tsofaffi.",
+ "values": {
+  "yes": "eh",
+  "no": "a'a",
+  "limited": "mai iyaka",
+  "hospital": "asibiti",
+  "clinic": "ɗakin shan magani"
+ },
+ "filters": {
+  "er": "🚑 Gaggawa",
+  "hosp": "🏥 Asibiti",
+  "wc": "♿ Ana iya shiga"
+ }
+}

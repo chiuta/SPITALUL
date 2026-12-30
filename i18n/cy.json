@@ -1,0 +1,57 @@
+{
+ "tagline": "ysbytai a chlinigau yn eich ymyl",
+ "singular": "Cyfleuster meddygol",
+ "fields": {
+  "amenity": "Math",
+  "emergency": "Adran achosion brys",
+  "operator": "Gweithredwr",
+  "opening_hours": "Oriau",
+  "phone": "Ffôn",
+  "website": "Gwefan",
+  "wheelchair": "Mynediad i gadair olwyn"
+ },
+ "reports": {
+  "ok": "✅ Yn gweithio",
+  "closed": "🚪 Ar gau",
+  "gone": "❌ Ddim yno bellach"
+ },
+ "landing": {
+  "headline": "Ble mae'r ysbyty agosaf?",
+  "lead": "Ysbytai a chlinigau yn Rwmania, fel y'u tagiwyd yn OpenStreetMap. Mewn argyfwng ffoniwch 112.",
+  "cards": [
+   [
+    "🚑",
+    "Argyfwng: 112",
+    "Os yw'n ddifrifol, peidiwch â chwilio map. Ffoniwch 112 a dilynwch y cyfarwyddiadau."
+   ],
+   [
+    "🏥",
+    "Hidlyddion",
+    "Dangos dim ond ysbytai neu leoedd a dagiwyd ag adran achosion brys."
+   ]
+  ],
+  "faq": [
+   [
+    "Alla i gerdded i mewn i unrhyw un ohonynt?",
+    "Peidiwch â dibynnu ar y map yn unig. Ffoniwch ymlaen llaw i holi am oriau, adrannau a derbyn cleifion."
+   ],
+   [
+    "Ydy'r rhestr yn gyflawn?",
+    "Na. Gall data OpenStreetMap fod ar goll neu wedi dyddio, gan gynnwys y tag argyfwng."
+   ]
+  ]
+ },
+ "notice": "Mewn argyfwng ffoniwch 112. Gall y data fod yn anghyflawn neu wedi dyddio.",
+ "values": {
+  "yes": "ie",
+  "no": "na",
+  "limited": "cyfyngedig",
+  "hospital": "ysbyty",
+  "clinic": "clinig"
+ },
+ "filters": {
+  "er": "🚑 Argyfwng",
+  "hosp": "🏥 Ysbyty",
+  "wc": "♿ Hygyrch"
+ }
+}

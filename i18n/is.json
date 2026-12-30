@@ -1,0 +1,57 @@
+{
+ "tagline": "sjúkrahús og læknastofur nálægt þér",
+ "singular": "Heilbrigðisstofnun",
+ "fields": {
+  "amenity": "Tegund",
+  "emergency": "Bráðamóttaka",
+  "operator": "Rekstraraðili",
+  "opening_hours": "Opnunartími",
+  "phone": "Sími",
+  "website": "Vefsíða",
+  "wheelchair": "Hjólastólaaðgengi"
+ },
+ "reports": {
+  "ok": "✅ Virkar",
+  "closed": "🚪 Lokað",
+  "gone": "❌ Ekki lengur þarna"
+ },
+ "landing": {
+  "headline": "Hvar er næsta sjúkrahús?",
+  "lead": "Sjúkrahús og læknastofur í Rúmeníu, eins og þau eru merkt í OpenStreetMap. Í neyð hringdu í 112.",
+  "cards": [
+   [
+    "🚑",
+    "Neyðartilvik: 112",
+    "Ef ástandið er alvarlegt skaltu ekki leita á korti. Hringdu í 112 og fylgdu fyrirmælum."
+   ],
+   [
+    "🏥",
+    "Síur",
+    "Sýna aðeins sjúkrahús eða staði sem merktir eru með bráðamóttöku."
+   ]
+  ],
+  "faq": [
+   [
+    "Get ég gengið beint inn á hvaða stað sem er?",
+    "Ekki treysta eingöngu á kortið. Hringdu á undan þér til að spyrja um opnunartíma, deildir og innlögn."
+   ],
+   [
+    "Er listinn tæmandi?",
+    "Nei. Gögn OpenStreetMap geta verið ófullnægjandi eða úrelt, þar á meðal merkingin um bráðamóttöku."
+   ]
+  ]
+ },
+ "notice": "Í neyð hringdu í 112. Gögnin geta verið ófullkomin eða úrelt.",
+ "values": {
+  "yes": "já",
+  "no": "nei",
+  "limited": "takmarkað",
+  "hospital": "sjúkrahús",
+  "clinic": "læknastofa"
+ },
+ "filters": {
+  "er": "🚑 Neyðartilvik",
+  "hosp": "🏥 Sjúkrahús",
+  "wc": "♿ Aðgengilegt"
+ }
+}

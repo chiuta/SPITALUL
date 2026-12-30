@@ -1,0 +1,57 @@
+{
+ "tagline": "yaqiningizdagi shifoxona va klinikalar",
+ "singular": "Tibbiyot muassasasi",
+ "fields": {
+  "amenity": "Turi",
+  "emergency": "Shoshilinch yordam boʻlimi",
+  "operator": "Operator",
+  "opening_hours": "Ish vaqti",
+  "phone": "Telefon",
+  "website": "Veb-sayt",
+  "wheelchair": "Nogironlar aravachasida kirish"
+ },
+ "reports": {
+  "ok": "✅ Ishlayapti",
+  "closed": "🚪 Yopiq",
+  "gone": "❌ Endi yoʻq"
+ },
+ "landing": {
+  "headline": "Eng yaqin shifoxona qayerda?",
+  "lead": "Ruminiyadagi shifoxona va klinikalar, OpenStreetMapʼda belgilangani boʻyicha. Favqulodda holatda 112 ga qoʻngʻiroq qiling.",
+  "cards": [
+   [
+    "🚑",
+    "Favqulodda holat: 112",
+    "Holat jiddiy boʻlsa, xaritadan qidirmang. 112 ga qoʻngʻiroq qiling va koʻrsatmalarga amal qiling."
+   ],
+   [
+    "🏥",
+    "Filtrlar",
+    "Faqat shifoxonalarni yoki shoshilinch yordam boʻlimi belgilangan joylarni koʻrsatish."
+   ]
+  ],
+  "faq": [
+   [
+    "Ularning istalganiga toʻgʻridan-toʻgʻri borsam boʻladimi?",
+    "Faqat xaritaga tayanmang. Ish vaqti, boʻlimlar va qabul tartibini oldindan qoʻngʻiroq qilib aniqlang."
+   ],
+   [
+    "Roʻyxat toʻliqmi?",
+    "Yoʻq. OpenStreetMap maʼlumotlari, jumladan shoshilinch yordam belgisi ham, yoʻq yoki eskirgan boʻlishi mumkin."
+   ]
+  ]
+ },
+ "notice": "Favqulodda holatda 112 ga qoʻngʻiroq qiling. Maʼlumotlar toʻliq boʻlmasligi yoki eskirgan boʻlishi mumkin.",
+ "values": {
+  "yes": "ha",
+  "no": "yoʻq",
+  "limited": "cheklangan",
+  "hospital": "shifoxona",
+  "clinic": "klinika"
+ },
+ "filters": {
+  "er": "🚑 Shoshilinch yordam",
+  "hosp": "🏥 Shifoxona",
+  "wc": "♿ Qulay kirish"
+ }
+}

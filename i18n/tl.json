@@ -1,0 +1,57 @@
+{
+ "tagline": "mga ospital at klinikang malapit sa iyo",
+ "singular": "Pasilidad medikal",
+ "fields": {
+  "amenity": "Uri",
+  "emergency": "Departamento ng emergency",
+  "operator": "Operator",
+  "opening_hours": "Oras",
+  "phone": "Telepono",
+  "website": "Website",
+  "wheelchair": "Access sa wheelchair"
+ },
+ "reports": {
+  "ok": "✅ Gumagana",
+  "closed": "🚪 Sarado",
+  "gone": "❌ Wala na roon"
+ },
+ "landing": {
+  "headline": "Nasaan ang pinakamalapit na ospital?",
+  "lead": "Mga ospital at klinika sa Romania, ayon sa pagkaka-tag sa OpenStreetMap. Sa emergency tumawag sa 112.",
+  "cards": [
+   [
+    "🚑",
+    "Emergency: 112",
+    "Kung malubha, huwag maghanap sa mapa. Tumawag sa 112 at sundin ang mga tagubilin."
+   ],
+   [
+    "🏥",
+    "Mga filter",
+    "Ipakita lang ang mga ospital o lugar na naka-tag na may departamento ng emergency."
+   ]
+  ],
+  "faq": [
+   [
+    "Puwede ba akong basta pumasok sa alinman sa mga ito?",
+    "Huwag sa mapa lang umasa. Tumawag muna tungkol sa oras, departamento at pagpapa-admit."
+   ],
+   [
+    "Kumpleto ba ang listahan?",
+    "Hindi. Maaaring kulang o luma ang datos ng OpenStreetMap, pati ang tag na emergency."
+   ]
+  ]
+ },
+ "notice": "Sa emergency tumawag sa 112. Maaaring hindi kumpleto o luma ang datos.",
+ "values": {
+  "yes": "oo",
+  "no": "hindi",
+  "limited": "limitado",
+  "hospital": "ospital",
+  "clinic": "klinika"
+ },
+ "filters": {
+  "er": "🚑 Emergency",
+  "hosp": "🏥 Ospital",
+  "wc": "♿ Accessible"
+ }
+}

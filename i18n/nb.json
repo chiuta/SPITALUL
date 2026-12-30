@@ -1,0 +1,57 @@
+{
+ "tagline": "sykehus og klinikker nær deg",
+ "singular": "Helseinstitusjon",
+ "fields": {
+  "amenity": "Type",
+  "emergency": "Akuttmottak",
+  "operator": "Operatør",
+  "opening_hours": "Åpningstider",
+  "phone": "Telefon",
+  "website": "Nettsted",
+  "wheelchair": "Rullestoltilgang"
+ },
+ "reports": {
+  "ok": "✅ Virker",
+  "closed": "🚪 Stengt",
+  "gone": "❌ Ikke der lenger"
+ },
+ "landing": {
+  "headline": "Hvor er nærmeste sykehus?",
+  "lead": "Sykehus og klinikker i Romania, slik de er merket i OpenStreetMap. Ring 112 i nødstilfeller.",
+  "cards": [
+   [
+    "🚑",
+    "Nødstilfelle: 112",
+    "Er det alvorlig, ikke søk på et kart. Ring 112 og følg instruksjonene."
+   ],
+   [
+    "🏥",
+    "Filtre",
+    "Vis bare sykehus eller steder merket med akuttmottak."
+   ]
+  ],
+  "faq": [
+   [
+    "Kan jeg gå rett inn på alle?",
+    "Ikke stol på kartet alene. Ring på forhånd om åpningstider, avdelinger og innleggelse."
+   ],
+   [
+    "Er listen komplett?",
+    "Nei. Data fra OpenStreetMap kan mangle eller være utdaterte, også merkingen for akutthjelp."
+   ]
+  ]
+ },
+ "notice": "Ring 112 i nødstilfeller. Dataene kan være ufullstendige eller utdaterte.",
+ "values": {
+  "yes": "ja",
+  "no": "nei",
+  "limited": "begrenset",
+  "hospital": "sykehus",
+  "clinic": "klinikk"
+ },
+ "filters": {
+  "er": "🚑 Akutt",
+  "hosp": "🏥 Sykehus",
+  "wc": "♿ Tilgjengelig"
+ }
+}

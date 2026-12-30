@@ -1,0 +1,57 @@
+{
+ "tagline": "bệnh viện và phòng khám gần bạn",
+ "singular": "Cơ sở y tế",
+ "fields": {
+  "amenity": "Loại",
+  "emergency": "Khoa cấp cứu",
+  "operator": "Đơn vị vận hành",
+  "opening_hours": "Giờ mở cửa",
+  "phone": "Điện thoại",
+  "website": "Trang web",
+  "wheelchair": "Lối cho xe lăn"
+ },
+ "reports": {
+  "ok": "✅ Đang hoạt động",
+  "closed": "🚪 Đã đóng",
+  "gone": "❌ Không còn ở đó"
+ },
+ "landing": {
+  "headline": "Bệnh viện gần nhất ở đâu?",
+  "lead": "Bệnh viện và phòng khám ở Romania, theo gắn thẻ trên OpenStreetMap. Khi khẩn cấp gọi 112.",
+  "cards": [
+   [
+    "🚑",
+    "Cấp cứu: 112",
+    "Nếu nghiêm trọng, đừng tìm trên bản đồ. Gọi 112 và làm theo hướng dẫn."
+   ],
+   [
+    "🏥",
+    "Bộ lọc",
+    "Chỉ hiện bệnh viện hoặc nơi được gắn thẻ có khoa cấp cứu."
+   ]
+  ],
+  "faq": [
+   [
+    "Tôi vào thẳng nơi nào cũng được?",
+    "Đừng chỉ dựa vào bản đồ. Gọi trước hỏi giờ, khoa và thủ tục tiếp nhận."
+   ],
+   [
+    "Danh sách có đầy đủ không?",
+    "Không. Dữ liệu OpenStreetMap có thể thiếu hoặc lỗi thời, kể cả thẻ cấp cứu."
+   ]
+  ]
+ },
+ "notice": "Khi khẩn cấp gọi 112. Dữ liệu có thể chưa đầy đủ hoặc lỗi thời.",
+ "values": {
+  "yes": "có",
+  "no": "không",
+  "limited": "hạn chế",
+  "hospital": "bệnh viện",
+  "clinic": "phòng khám"
+ },
+ "filters": {
+  "er": "🚑 Cấp cứu",
+  "hosp": "🏥 Bệnh viện",
+  "wc": "♿ Dễ tiếp cận"
+ }
+}

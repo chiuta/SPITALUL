@@ -1,0 +1,57 @@
+{
+ "tagline": "sptarijiet u kliniċi qribek",
+ "singular": "Faċilità medika",
+ "fields": {
+  "amenity": "Tip",
+  "emergency": "Dipartiment tal-emerġenza",
+  "operator": "Operatur",
+  "opening_hours": "Ħinijiet",
+  "phone": "Telefon",
+  "website": "Sit web",
+  "wheelchair": "Aċċess bis-siġġu tar-roti"
+ },
+ "reports": {
+  "ok": "✅ Jaħdem",
+  "closed": "🚪 Magħluq",
+  "gone": "❌ M’għadux jeżisti"
+ },
+ "landing": {
+  "headline": "Fejn hu l-eqreb sptar?",
+  "lead": "Sptarijiet u kliniċi fir-Rumanija, kif immarkati f’OpenStreetMap. F’emerġenza ċempel 112.",
+  "cards": [
+   [
+    "🚑",
+    "Emerġenza: 112",
+    "Jekk hi serja, tfittixx fuq mappa. Ċempel 112 u segwi l-istruzzjonijiet."
+   ],
+   [
+    "🏥",
+    "Filtri",
+    "Uri biss sptarijiet jew postijiet b’dipartiment tal-emerġenza."
+   ]
+  ],
+  "faq": [
+   [
+    "Nista’ sempliċement nidħol f’xi wieħed?",
+    "Tistrieħx fuq il-mappa biss. Ċempel minn qabel dwar ħinijiet, dipartimenti u dħul."
+   ],
+   [
+    "Il-lista kompluta?",
+    "Le. Id-data ta’ OpenStreetMap tista’ tkun nieqsa jew skaduta, inkluża t-tikketta tal-emerġenza."
+   ]
+  ]
+ },
+ "notice": "F’emerġenza ċempel 112. Id-data tista’ tkun mhux kompluta jew skaduta.",
+ "values": {
+  "yes": "iva",
+  "no": "le",
+  "limited": "limitat",
+  "hospital": "sptar",
+  "clinic": "klinika"
+ },
+ "filters": {
+  "er": "🚑 Emerġenza",
+  "hosp": "🏥 Sptar",
+  "wc": "♿ Aċċessibbli"
+ }
+}

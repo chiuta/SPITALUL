@@ -1,0 +1,57 @@
+{
+ "tagline": "bolnišnice in klinike v bližini",
+ "singular": "Zdravstvena ustanova",
+ "fields": {
+  "amenity": "Vrsta",
+  "emergency": "Urgenca",
+  "operator": "Upravljavec",
+  "opening_hours": "Delovni čas",
+  "phone": "Telefon",
+  "website": "Spletna stran",
+  "wheelchair": "Dostop z vozičkom"
+ },
+ "reports": {
+  "ok": "✅ Deluje",
+  "closed": "🚪 Zaprto",
+  "gone": "❌ Ne obstaja več"
+ },
+ "landing": {
+  "headline": "Kje je najbližja bolnišnica?",
+  "lead": "Bolnišnice in klinike v Romuniji po OpenStreetMap. V nujnem primeru pokličite 112.",
+  "cards": [
+   [
+    "🚑",
+    "Klic v sili: 112",
+    "Če je resno, ne iščite po zemljevidu. Pokličite 112 in sledite navodilom."
+   ],
+   [
+    "🏥",
+    "Filtri",
+    "Pokaži le bolnišnice ali kraje z urgenco."
+   ]
+  ],
+  "faq": [
+   [
+    "Lahko kar vstopim kamor koli?",
+    "Ne zanašajte se le na zemljevid. Prej pokličite glede urnika, oddelkov in sprejema."
+   ],
+   [
+    "Je seznam popoln?",
+    "Ne. Podatki OpenStreetMap lahko manjkajo ali so zastareli, tudi oznaka urgence."
+   ]
+  ]
+ },
+ "notice": "V nujnem primeru pokličite 112. Podatki so lahko nepopolni ali zastareli.",
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "omejeno",
+  "hospital": "bolnišnica",
+  "clinic": "klinika"
+ },
+ "filters": {
+  "er": "🚑 Urgenca",
+  "hosp": "🏥 Bolnišnica",
+  "wc": "♿ Dostopno"
+ }
+}

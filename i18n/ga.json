@@ -1,0 +1,57 @@
+{
+ "tagline": "ospidéil agus clinicí in aice leat",
+ "singular": "Áis leighis",
+ "fields": {
+  "amenity": "Cineál",
+  "emergency": "Roinn éigeandála",
+  "operator": "Oibreoir",
+  "opening_hours": "Uaireanta",
+  "phone": "Fón",
+  "website": "Suíomh gréasáin",
+  "wheelchair": "Rochtain do chathaoir rothaí"
+ },
+ "reports": {
+  "ok": "✅ Ag obair",
+  "closed": "🚪 Dúnta",
+  "gone": "❌ Níl sé ann níos mó"
+ },
+ "landing": {
+  "headline": "Cá bhfuil an t-ospidéal is gaire?",
+  "lead": "Ospidéil agus clinicí sa Rómáin, mar atá in OpenStreetMap. In éigeandáil glaoigh ar 112.",
+  "cards": [
+   [
+    "🚑",
+    "Éigeandáil: 112",
+    "Más rud tromchúiseach é, ná cuardaigh léarscáil. Glaoigh ar 112 agus lean na treoracha."
+   ],
+   [
+    "🏥",
+    "Scagairí",
+    "Ná taispeáin ach ospidéil nó áiteanna a bhfuil roinn éigeandála iontu."
+   ]
+  ],
+  "faq": [
+   [
+    "An féidir siúl isteach in aon cheann acu?",
+    "Ná braith ar an léarscáil amháin. Cuir glaoch roimh ré faoi uaireanta, ranna agus iontráil."
+   ],
+   [
+    "An bhfuil an liosta iomlán?",
+    "Níl. D’fhéadfadh sonraí OpenStreetMap a bheith ar iarraidh nó as dáta, an chlib éigeandála san áireamh."
+   ]
+  ]
+ },
+ "notice": "In éigeandáil glaoigh ar 112. D’fhéadfadh sonraí a bheith neamhiomlán nó as dáta.",
+ "values": {
+  "yes": "tá",
+  "no": "níl",
+  "limited": "teoranta",
+  "hospital": "ospidéal",
+  "clinic": "clinic"
+ },
+ "filters": {
+  "er": "🚑 Éigeandáil",
+  "hosp": "🏥 Ospidéal",
+  "wc": "♿ Inrochtana"
+ }
+}

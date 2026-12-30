@@ -1,0 +1,57 @@
+{
+ "tagline": "ziekenhuizen en klinieken in de buurt",
+ "singular": "Zorginstelling",
+ "fields": {
+  "amenity": "Type",
+  "emergency": "Spoedeisende hulp",
+  "operator": "Exploitant",
+  "opening_hours": "Openingstijden",
+  "phone": "Telefoon",
+  "website": "Website",
+  "wheelchair": "Rolstoeltoegang"
+ },
+ "reports": {
+  "ok": "✅ Werkt",
+  "closed": "🚪 Gesloten",
+  "gone": "❌ Bestaat niet meer"
+ },
+ "landing": {
+  "headline": "Waar is het dichtstbijzijnde ziekenhuis?",
+  "lead": "Ziekenhuizen en klinieken in Roemenië uit OpenStreetMap. Bel 112 in een noodgeval.",
+  "cards": [
+   [
+    "🚑",
+    "Noodnummer: 112",
+    "Is het ernstig, zoek dan niet op een kaart. Bel 112 en volg de instructies."
+   ],
+   [
+    "🏥",
+    "Filters",
+    "Toon alleen ziekenhuizen of plekken met spoedeisende hulp."
+   ]
+  ],
+  "faq": [
+   [
+    "Kan ik overal zomaar binnenlopen?",
+    "Vertrouw niet alleen op de kaart. Bel vooraf over tijden, afdelingen en opname."
+   ],
+   [
+    "Is de lijst compleet?",
+    "Nee. OpenStreetMap-gegevens kunnen ontbreken of verouderd zijn, ook de spoedaanduiding."
+   ]
+  ]
+ },
+ "notice": "Bel 112 in een noodgeval. Gegevens kunnen onvolledig of verouderd zijn.",
+ "values": {
+  "yes": "ja",
+  "no": "nee",
+  "limited": "beperkt",
+  "hospital": "ziekenhuis",
+  "clinic": "kliniek"
+ },
+ "filters": {
+  "er": "🚑 Spoed",
+  "hosp": "🏥 Ziekenhuis",
+  "wc": "♿ Toegankelijk"
+ }
+}

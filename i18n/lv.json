@@ -1,0 +1,57 @@
+{
+ "tagline": "slimnīcas un klīnikas tavā tuvumā",
+ "singular": "Ārstniecības iestāde",
+ "fields": {
+  "amenity": "Tips",
+  "emergency": "Neatliekamās palīdzības nodaļa",
+  "operator": "Apsaimniekotājs",
+  "opening_hours": "Darba laiks",
+  "phone": "Tālrunis",
+  "website": "Tīmekļa vietne",
+  "wheelchair": "Pieejams ratiņkrēslā"
+ },
+ "reports": {
+  "ok": "✅ Darbojas",
+  "closed": "🚪 Slēgts",
+  "gone": "❌ Vairs nepastāv"
+ },
+ "landing": {
+  "headline": "Kur ir tuvākā slimnīca?",
+  "lead": "Slimnīcas un klīnikas Rumānijā pēc OpenStreetMap. Ārkārtas gadījumā zvani 112.",
+  "cards": [
+   [
+    "🚑",
+    "Ārkārtas tālrunis: 112",
+    "Ja stāvoklis nopietns, nemeklē kartē. Zvani 112 un seko norādēm."
+   ],
+   [
+    "🏥",
+    "Filtri",
+    "Rādīt tikai slimnīcas vai vietas ar neatliekamo palīdzību."
+   ]
+  ],
+  "faq": [
+   [
+    "Vai varu vienkārši ieiet jebkurā?",
+    "Nepaļaujies tikai uz karti. Iepriekš pa tālruni noskaidro laikus, nodaļas un uzņemšanu."
+   ],
+   [
+    "Vai saraksts ir pilnīgs?",
+    "Nē. OpenStreetMap datu var nebūt vai tie var būt novecojuši, arī neatliekamās palīdzības atzīme."
+   ]
+  ]
+ },
+ "notice": "Ārkārtas gadījumā zvani 112. Dati var būt nepilnīgi vai novecojuši.",
+ "values": {
+  "yes": "jā",
+  "no": "nē",
+  "limited": "ierobežota",
+  "hospital": "slimnīca",
+  "clinic": "klīnika"
+ },
+ "filters": {
+  "er": "🚑 Neatliekamā",
+  "hosp": "🏥 Slimnīca",
+  "wc": "♿ Pieejams"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "tagline": "haiglad ja kliinikud sinu lähedal",
+ "singular": "Raviasutus",
+ "fields": {
+  "amenity": "Tüüp",
+  "emergency": "Erakorralise meditsiini osakond",
+  "operator": "Haldaja",
+  "opening_hours": "Lahtiolekuajad",
+  "phone": "Telefon",
+  "website": "Veebileht",
+  "wheelchair": "Ratastooliga ligipääs"
+ },
+ "reports": {
+  "ok": "✅ Töötab",
+  "closed": "🚪 Suletud",
+  "gone": "❌ Pole enam olemas"
+ },
+ "landing": {
+  "headline": "Kus on lähim haigla?",
+  "lead": "Rumeenia haiglad ja kliinikud OpenStreetMapi järgi. Hädaolukorras helista 112.",
+  "cards": [
+   [
+    "🚑",
+    "Hädaabi: 112",
+    "Kui olukord on tõsine, ära otsi kaardilt. Helista 112 ja järgi juhiseid."
+   ],
+   [
+    "🏥",
+    "Filtrid",
+    "Näita ainult haiglaid või erakorralise meditsiini osakonnaga kohti."
+   ]
+  ],
+  "faq": [
+   [
+    "Kas võin lihtsalt kohale minna?",
+    "Ära looda ainult kaardile. Küsi telefonitsi aegu, osakondi ja vastuvõttu."
+   ],
+   [
+    "Kas loend on täielik?",
+    "Ei. OpenStreetMapi andmed võivad puududa või olla aegunud, ka erakorralise abi märge."
+   ]
+  ]
+ },
+ "notice": "Hädaolukorras helista 112. Andmed võivad olla puudulikud või aegunud.",
+ "values": {
+  "yes": "jah",
+  "no": "ei",
+  "limited": "piiratud",
+  "hospital": "haigla",
+  "clinic": "kliinik"
+ },
+ "filters": {
+  "er": "🚑 Erakorraline",
+  "hosp": "🏥 Haigla",
+  "wc": "♿ Ligipääsetav"
+ }
+}

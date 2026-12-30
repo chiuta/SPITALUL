@@ -1,0 +1,57 @@
+{
+ "tagline": "ligoninės ir klinikos netoliese",
+ "singular": "Gydymo įstaiga",
+ "fields": {
+  "amenity": "Tipas",
+  "emergency": "Priėmimo skyrius",
+  "operator": "Operatorius",
+  "opening_hours": "Darbo laikas",
+  "phone": "Telefonas",
+  "website": "Svetainė",
+  "wheelchair": "Pritaikyta neįgaliųjų vežimėliui"
+ },
+ "reports": {
+  "ok": "✅ Veikia",
+  "closed": "🚪 Uždaryta",
+  "gone": "❌ Nebeveikia"
+ },
+ "landing": {
+  "headline": "Kur artimiausia ligoninė?",
+  "lead": "Ligoninės ir klinikos Rumunijoje pagal OpenStreetMap. Nelaimės atveju skambinkite 112.",
+  "cards": [
+   [
+    "🚑",
+    "Pagalbos numeris: 112",
+    "Jei rimta, neieškokite žemėlapyje. Skambinkite 112 ir vykdykite nurodymus."
+   ],
+   [
+    "🏥",
+    "Filtrai",
+    "Rodyti tik ligonines ar vietas su priėmimo skyriumi."
+   ]
+  ],
+  "faq": [
+   [
+    "Ar galiu tiesiog užeiti į bet kurią?",
+    "Nepasikliaukite vien žemėlapiu. Iš anksto paskambinkite dėl laiko, skyrių ir priėmimo."
+   ],
+   [
+    "Ar sąrašas pilnas?",
+    "Ne. OpenStreetMap duomenų gali nebūti ar jie pasenę, taip pat ir skubios pagalbos žyma."
+   ]
+  ]
+ },
+ "notice": "Nelaimės atveju skambinkite 112. Duomenys gali būti nepilni ar pasenę.",
+ "values": {
+  "yes": "taip",
+  "no": "ne",
+  "limited": "ribota",
+  "hospital": "ligoninė",
+  "clinic": "klinika"
+ },
+ "filters": {
+  "er": "🚑 Skubi pagalba",
+  "hosp": "🏥 Ligoninė",
+  "wc": "♿ Pritaikyta"
+ }
+}

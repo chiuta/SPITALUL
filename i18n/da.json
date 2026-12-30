@@ -1,0 +1,57 @@
+{
+ "tagline": "hospitaler og klinikker i nærheden",
+ "singular": "Behandlingssted",
+ "fields": {
+  "amenity": "Type",
+  "emergency": "Akutmodtagelse",
+  "operator": "Operatør",
+  "opening_hours": "Åbningstider",
+  "phone": "Telefon",
+  "website": "Hjemmeside",
+  "wheelchair": "Kørestolsadgang"
+ },
+ "reports": {
+  "ok": "✅ Virker",
+  "closed": "🚪 Lukket",
+  "gone": "❌ Findes ikke længere"
+ },
+ "landing": {
+  "headline": "Hvor er det nærmeste hospital?",
+  "lead": "Hospitaler og klinikker i Rumænien, som registreret i OpenStreetMap. Ring 112 i en nødsituation.",
+  "cards": [
+   [
+    "🚑",
+    "Nødopkald: 112",
+    "Er det alvorligt, så søg ikke på et kort. Ring 112, og følg anvisningerne."
+   ],
+   [
+    "🏥",
+    "Filtre",
+    "Vis kun hospitaler eller steder markeret med akutmodtagelse."
+   ]
+  ],
+  "faq": [
+   [
+    "Kan jeg bare møde op et af stederne?",
+    "Stol ikke kun på kortet. Ring på forhånd om tider, afdelinger og indlæggelse."
+   ],
+   [
+    "Er listen komplet?",
+    "Nej. Data fra OpenStreetMap kan mangle eller være forældede, også markeringen af akutmodtagelse."
+   ]
+  ]
+ },
+ "notice": "Ring 112 i en nødsituation. Data kan være ufuldstændige eller forældede.",
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begrænset",
+  "hospital": "hospital",
+  "clinic": "klinik"
+ },
+ "filters": {
+  "er": "🚑 Akut",
+  "hosp": "🏥 Hospital",
+  "wc": "♿ Tilgængelig"
+ }
+}

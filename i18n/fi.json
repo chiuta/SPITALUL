@@ -1,0 +1,57 @@
+{
+ "tagline": "sairaalat ja klinikat lähelläsi",
+ "singular": "Hoitolaitos",
+ "fields": {
+  "amenity": "Tyyppi",
+  "emergency": "Päivystys",
+  "operator": "Ylläpitäjä",
+  "opening_hours": "Aukioloajat",
+  "phone": "Puhelin",
+  "website": "Verkkosivu",
+  "wheelchair": "Esteetön pyörätuolilla"
+ },
+ "reports": {
+  "ok": "✅ Toimii",
+  "closed": "🚪 Suljettu",
+  "gone": "❌ Ei enää olemassa"
+ },
+ "landing": {
+  "headline": "Missä on lähin sairaala?",
+  "lead": "Romanian sairaalat ja klinikat OpenStreetMapin mukaan. Hätätilanteessa soita 112.",
+  "cards": [
+   [
+    "🚑",
+    "Hätänumero: 112",
+    "Jos tilanne on vakava, älä etsi kartalta. Soita 112 ja noudata ohjeita."
+   ],
+   [
+    "🏥",
+    "Suodattimet",
+    "Näytä vain sairaalat tai päivystykselliset paikat."
+   ]
+  ],
+  "faq": [
+   [
+    "Voinko vain kävellä sisään?",
+    "Älä luota pelkkään karttaan. Soita etukäteen ajoista, osastoista ja vastaanotosta."
+   ],
+   [
+    "Onko luettelo täydellinen?",
+    "Ei. OpenStreetMapin tiedot voivat puuttua tai olla vanhoja, myös päivystysmerkintä."
+   ]
+  ]
+ },
+ "notice": "Hätätilanteessa soita 112. Tiedot voivat olla puutteellisia tai vanhentuneita.",
+ "values": {
+  "yes": "kyllä",
+  "no": "ei",
+  "limited": "rajoitettu",
+  "hospital": "sairaala",
+  "clinic": "klinikka"
+ },
+ "filters": {
+  "er": "🚑 Päivystys",
+  "hosp": "🏥 Sairaala",
+  "wc": "♿ Esteetön"
+ }
+}

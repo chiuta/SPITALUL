@@ -1,0 +1,57 @@
+{
+ "tagline": "sjukhus och kliniker nära dig",
+ "singular": "Vårdinrättning",
+ "fields": {
+  "amenity": "Typ",
+  "emergency": "Akutmottagning",
+  "operator": "Operatör",
+  "opening_hours": "Öppettider",
+  "phone": "Telefon",
+  "website": "Webbplats",
+  "wheelchair": "Rullstolsanpassat"
+ },
+ "reports": {
+  "ok": "✅ Fungerar",
+  "closed": "🚪 Stängt",
+  "gone": "❌ Finns inte längre"
+ },
+ "landing": {
+  "headline": "Var ligger närmaste sjukhus?",
+  "lead": "Sjukhus och kliniker i Rumänien från OpenStreetMap. Ring 112 i en nödsituation.",
+  "cards": [
+   [
+    "🚑",
+    "Nödnummer: 112",
+    "Är det allvarligt, leta inte på en karta. Ring 112 och följ anvisningarna."
+   ],
+   [
+    "🏥",
+    "Filter",
+    "Visa bara sjukhus eller platser med akutmottagning."
+   ]
+  ],
+  "faq": [
+   [
+    "Kan jag bara gå in på vilken som helst?",
+    "Lita inte enbart på kartan. Ring i förväg om tider, avdelningar och mottagning."
+   ],
+   [
+    "Är listan komplett?",
+    "Nej. Data från OpenStreetMap kan saknas eller vara inaktuella, även uppgiften om akut."
+   ]
+  ]
+ },
+ "notice": "Ring 112 i en nödsituation. Data kan vara ofullständiga eller inaktuella.",
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begränsat",
+  "hospital": "sjukhus",
+  "clinic": "klinik"
+ },
+ "filters": {
+  "er": "🚑 Akut",
+  "hosp": "🏥 Sjukhus",
+  "wc": "♿ Tillgänglig"
+ }
+}

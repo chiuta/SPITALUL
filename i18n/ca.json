@@ -1,0 +1,57 @@
+{
+ "tagline": "hospitals i clíniques a prop",
+ "singular": "Centre mèdic",
+ "fields": {
+  "amenity": "Tipus",
+  "emergency": "Servei d'urgències",
+  "operator": "Operador",
+  "opening_hours": "Horari",
+  "phone": "Telèfon",
+  "website": "Lloc web",
+  "wheelchair": "Accés amb cadira de rodes"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "closed": "🚪 Tancat",
+  "gone": "❌ Ja no hi és"
+ },
+ "landing": {
+  "headline": "On és l'hospital més proper?",
+  "lead": "Hospitals i clíniques de Romania, tal com estan marcats a OpenStreetMap. En cas d'urgència truqueu al 112.",
+  "cards": [
+   [
+    "🚑",
+    "Urgències: 112",
+    "Si és greu, no busqueu al mapa. Truqueu al 112 i seguiu les indicacions."
+   ],
+   [
+    "🏥",
+    "Filtres",
+    "Mostra només hospitals o llocs marcats amb urgències."
+   ]
+  ],
+  "faq": [
+   [
+    "Puc anar directament a qualsevol?",
+    "No confieu només en el mapa. Truqueu abans per l'horari, els serveis i l'admissió."
+   ],
+   [
+    "La llista és completa?",
+    "No. Les dades d'OpenStreetMap poden faltar o ser antigues, també la marca d'urgències."
+   ]
+  ]
+ },
+ "notice": "En cas d'urgència truqueu al 112. Les dades poden ser incompletes o antigues.",
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitat",
+  "hospital": "hospital",
+  "clinic": "clínica"
+ },
+ "filters": {
+  "er": "🚑 Urgències",
+  "hosp": "🏥 Hospitals",
+  "wc": "♿ Accessible"
+ }
+}
